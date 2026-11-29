@@ -61,7 +61,8 @@ set -gx VOLTA_HOME "$HOME/.volta"
 fish_add_path "$VOLTA_HOME/bin"
 
 # Ionic Capacitor
-set -gx CAPACITOR_ANDROID_STUDIO_PATH "/usr/local/bin/android-studio"
+set -gx CAPACITOR_ANDROID_STUDIO_PATH "/opt/android-studio/bin/studio"
+set -gx JAVA_HOME "/opt/android-studio/jbr"
 
 # OpenCode / Strix / user-local tools (fish_add_path skips dirs that don't exist)
 fish_add_path "$HOME/.opencode/bin" "$HOME/.strix/bin" "$HOME/.local/bin"
