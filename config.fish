@@ -18,7 +18,7 @@ set -gx EDITOR nvim
 
 # Homebrew (Linux); skip silently on machines without it
 if test -f /home/linuxbrew/.linuxbrew/bin/brew
-    eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
+    /home/linuxbrew/.linuxbrew/bin/brew shellenv fish | source
 end
 
 # Add Bun global bin directory to PATH (skipped if it doesn't exist)
@@ -46,7 +46,7 @@ end
 
 # SDKMan
 # NOTE: sdkman-init.sh is a bash script and cannot be sourced by fish.
-set -gx SDKMAN_DIR "$HOME/.sdkman"
+set --query SDKMAN_DIR || set -gx SDKMAN_DIR "$HOME/.sdkman"
 
 # Android
 set -gx ANDROID_HOME "$HOME/Android/Sdk"

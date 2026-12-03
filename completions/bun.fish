@@ -115,7 +115,7 @@ complete -c bun \
 
 # Complete "-v/--version" if we have no subcommand.
 complete -c bun \
-	-n "not __fish_use_subcommand" -l "version" -s "v" -d 'Bun\'s version' -x
+	-n "__fish_use_subcommand" -l "version" -s "v" -d 'Bun\'s version' -x
 
 # Complete additional subcommands.
 complete -c bun \

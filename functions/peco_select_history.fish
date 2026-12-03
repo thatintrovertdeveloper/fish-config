@@ -7,7 +7,7 @@ function peco_select_history
 
   history|peco $peco_flags|read foo
 
-  if [ $foo ]
+  if test -n "$foo"
     commandline $foo
   else
     commandline ''

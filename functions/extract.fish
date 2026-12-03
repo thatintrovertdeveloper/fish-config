@@ -13,8 +13,12 @@ function extract --description "Expand or extract bundled & compressed files"
       end
     case tgz  # same as tar.gz
       tar -zxvf $argv[1]
-    case bz2  # tar compressed with bzip2
-      tar -jxvf $argv[1]
+    case bz2  # bzip2-compressed file or tar bundle
+      if test (echo $argv[1] | awk -F. '{print $(NF-1)}') = tar  # tar bundle compressed with bzip2
+        tar -jxvf $argv[1]
+      else  # single bzip2
+        bunzip2 $argv[1]
+      end
     case rar
       unrar x $argv[1]
     case zip
