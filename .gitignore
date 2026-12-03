@@ -11,3 +11,4 @@ conf.d.backup
 
 # Agent skills folders
 .agents/
+.claude/
