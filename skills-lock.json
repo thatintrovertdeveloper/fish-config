@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "skills": {
+    "fish-shell-scripting": {
+      "source": "porada/domfiles",
+      "sourceType": "github",
+      "skillPath": "skills/fish-shell-scripting/SKILL.md",
+      "computedHash": "f8aa3086cc6d05c3eb09dfbba20989251c59b23b71ffa3c218e63993cb7d9ba9",
+      "commit": "fb8c9a34ce0869ab6f4b90db8ac85316b9bcdcb5"
+    }
+  }
+}
