@@ -38,7 +38,8 @@ function __z -d "Jump to a recent directory."
         printf "%s purged!\n" $Z_DATA
         return 0
     else if set -q _flag_delete
-        sed -i -e "\:^$PWD|.*:d" $Z_DATA
+        # Portable -i.bak works on GNU and BSD sed; plain -i leaves a stray "-e" backup on macOS.
+        sed -i.bak -e "\:^$PWD|.*:d" $Z_DATA; and command rm -f "$Z_DATA.bak"
         return 0
     end
 

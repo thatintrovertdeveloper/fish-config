@@ -8,8 +8,8 @@ Personal Fish shell configuration with custom functions, completions, and plugin
 - **Fisher Plugins**: Seven plugins tracked in `fish_plugins`; install and sync with `fisher`
 - **Interactive Tools**: Starship prompt and zoxide directory jumping, guarded by `status is-interactive`
 - **Node Version Management**: Vendored `nvm.fish`; defaults live in `conf.d/nvm.fish`
-- **Shell Environment**: Homebrew on Linux, pyenv, SDKMAN, Bun, Android SDK, Flutter, and Volta via `fish_add_path`
-- **Completions**: Tab completions for `bun`, `fisher`, `nvm`, and `sdk`
+- **Shell Environment**: Homebrew on macOS (Apple Silicon `/opt/homebrew`, Intel `/usr/local`) and Linux (`/home/linuxbrew/.linuxbrew`), pyenv, SDKMAN, Bun, Android SDK (macOS `~/Library/Android/sdk`, Linux `~/Android/Sdk`), Flutter, Volta, and mise via `fish_add_path`/guarded init
+- **Completions**: Tab completions for `bun`, `fisher`, `nvm`, `sdk`, and `openspec` (generated: `openspec completion generate fish > completions/openspec.fish`)
 
 ## 📁 Structure
 
